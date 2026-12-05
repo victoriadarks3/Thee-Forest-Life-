@@ -24,8 +24,18 @@ Forest Focus is a biology and ecology project exploring the temperate deciduous 
 No special software or coding is required to view this project. Open the repository and explore the README sections to review the research, visuals, and scientific references.
 
 ### Key Project Sections
-
-- **Biome Overview:** Climate, location, and environmental characteristics.
+1. Introduction
+A temperate deciduous forest is a biome that has trees that lose their leaves during certain times of the year, especially in the fall. This biome experiences four seasons: spring, summer, fall, and winter. Each season brings changes in temperature and the environment. These forests are home to different types of plants and animals that depend on the environment to survive.
+2. Geographic Location
+Temperate deciduous forests are found in different parts of the world, including eastern North America, Europe, and eastern Asia. These forests usually grow in areas that receive enough rainfall and have moderate temperatures. The seasonal climate allows many different plants and animals to live in these environments.
+3. Climate and Weather
+One thing that makes this biome different is that it experiences four seasons throughout the year. The weather changes depending on the season.
+- Spring: Temperatures begin to warm up, and new leaves and flowers start growing.
+- Summer: The weather is usually warm and humid, which helps plants grow.
+- Fall: Temperatures start dropping, and tree leaves change colors before falling.
+- Winter: Temperatures become colder, and some areas experience snow.
+The average yearly precipitation is about 75–150 centimeters, which provides enough water for most of the vegetation in this biome.
+- **Biome Overview:** Climate, location, and environmental characteristics. 
 - **Plant Life:** Plant species, adaptations, and ecological roles.
 - **Animal Life:** Animal species, adaptations, and survival strategies.
 - **Ecological Relationships:** Interactions between organisms.

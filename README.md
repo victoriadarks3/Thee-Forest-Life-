@@ -1,8 +1,8 @@
-# 🌳 Thee Forest Focus
+## 🌳 Thee Forest Focus
 
-## AI-Enhanced Temperate Deciduous Forest Biome Analysis
+# AI-Enhanced Temperate Deciduous Forest Biome Analysis
 
-Project Overview
+#### Project Overview
 
 For this project, I chose to focus on the temperate deciduous forest biome. I wanted to learn more about the plants and animals that live in this environment and how they survive throughout the year. This project explores the biome's location, climate, vegetation, animal life, and environmental importance.
 

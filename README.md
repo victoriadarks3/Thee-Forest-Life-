@@ -8,7 +8,9 @@ Forest Focus is a biology and ecology project exploring the temperate deciduous 
 
 ### Project Preview
 
-The project homepage and scientific visuals will be displayed here.
+![Autumn-colored forest beside a lake](images/temperate-deciduous-forest.jpg)
+
+*A colorful forest scene showing autumn foliage beside a lake.*
 
 ### Technologies & Tools Used
 

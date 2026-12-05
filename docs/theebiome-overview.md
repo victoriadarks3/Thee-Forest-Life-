@@ -27,7 +27,7 @@ The temperate deciduous forest is a land biome found in regions that experience 
 
 Temperate deciduous forests have several characteristics that make them different from other biomes.
 
-#### Biome Type: Terrestrial forest biome
+#### Biome Type: ##### Terrestrial forest biome
 
 ####  Spring, summer, fall, and winter
 

@@ -39,7 +39,7 @@ Vegetation: Mostly broadleaf trees, shrubs, ferns, mosses, and wildflowers.
 
 Soil: Often fertile because decomposing leaves and other organic materials return nutrients to the ground.
 
-Geographic Distribution
+## Geographic Distribution
 
 Temperate deciduous forests are mainly found in the eastern United States and Canada, parts of Europe, and eastern Asia, including China and Japan. Smaller areas of temperate forests also occur in other parts of the world.
 

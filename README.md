@@ -14,7 +14,10 @@ For this project, I chose to focus on the temperate deciduous forest biome. I wa
 Project Title
 
 
-TABLE OF CONTENTS 
+
+
+
+### TABLE OF CONTENTS 
 
 - Project Overview
 
@@ -32,9 +35,9 @@ TABLE OF CONTENTS
 
 
 
-Key Project Sections
+### Key Project Sections
 
-Explore the different topics I covered in this project:
+#### Explore the different topics I covered in this project:
 
 Biome Overview
 

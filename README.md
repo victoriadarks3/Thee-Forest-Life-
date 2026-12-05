@@ -43,19 +43,19 @@ Project Title
 
 #### Explore the different topics I covered in this project:
 
-Biome Overview
+1. Biome Overview
 
-Geographic Location
+2. Geographic Location
 
-Climate and Weather
+3. Climate and Weather
 
-Vegetation and Plant Life
+4. Vegetation and Plant Life
 
-Animal Life
+5. Animal Life
 
-Ecological Importance
+6. Ecological Importance
 
-Environmental Challenges
+7. Environmental Challenges
 
 
 

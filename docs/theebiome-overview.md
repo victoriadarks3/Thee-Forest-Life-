@@ -2,7 +2,7 @@
 -Temperate Deciduous Forest Biome
 
 
-../images/
+https://github.com/victoriadarks3/Thee-Forest-Life-/blob/victoriadarks3-patch-1/forest%20pic2.jpg?raw=true
 
 
 

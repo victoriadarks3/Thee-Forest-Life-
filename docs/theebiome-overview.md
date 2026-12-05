@@ -27,17 +27,17 @@ The temperate deciduous forest is a land biome found in regions that experience 
 
 Temperate deciduous forests have several characteristics that make them different from other biomes.
 
-Biome Type: Terrestrial forest biome
+### Biome Type: Terrestrial forest biome
 
-Seasons: Spring, summer, fall, and winter
+###  Spring, summer, fall, and winter
 
-Temperature: Temperatures can range from very cold winters to warm summers.
+### Temperature: Temperatures can range from very cold winters to warm summers.
 
-Precipitation: Approximately 75–150 cm (30–59 inches) annually.
+### Precipitation: Approximately 75–150 cm (30–59 inches) annually.
 
-Vegetation: Mostly broadleaf trees, shrubs, ferns, mosses, and wildflowers.
+### Vegetation: Mostly broadleaf trees, shrubs, ferns, mosses, and wildflowers.
 
-Soil: Often fertile because decomposing leaves and other organic materials return nutrients to the ground.
+### Soil: Often fertile because decomposing leaves and other organic materials return nutrients to the ground.
 
 ## Geographic Distribution
 

@@ -2,6 +2,7 @@
 -Temperate Deciduous Forest Biome
 
 
+../images/
 
 
 

@@ -2,11 +2,11 @@
 
 ## AI-Enhanced Temperate Deciduous Forest Biome Analysis
 
-### Project Overview
+Project Overview
 
-Forest Focus is a biology and ecology project exploring the temperate deciduous forest biome. It examines the biome's climate, plant and animal adaptations, ecological relationships, energy flow, and environmental challenges. The project uses scientific research and visuals to explain how organisms interact with their environment and adapt to seasonal changes.
+For this project, I chose to focus on the temperate deciduous forest biome. I wanted to learn more about the plants and animals that live in this environment and how they survive throughout the year. This project explores the biome's location, climate, vegetation, animal life, and environmental importance.
 
-### Project Preview
+
 
 ![Autumn-colored forest beside a lake](images/temperate-deciduous-forest.jpg)
 
@@ -14,43 +14,45 @@ Forest Focus is a biology and ecology project exploring the temperate deciduous 
 Project Title
 
 
+TABLE OF CONTENTS 
 
-Project Introduction
-
-
-
-Table of Contents
-
-
+Project Overview
 
 Technology Used
 
-
-
 Setup and Usage
+
+Key Project Sections
+
+Visuals and Project Links
+
+References
+
+License Information
 
 
 
 Key Project Sections
-- Biome Overview
-- Geographic Location
-- Climate and Weather
-- Vegetation and Plant Life
-- Animal Life
-- Ecological Importance
-- Environmental Challenges
+
+Explore the different topics covered in this project:
+
+Biome Overview
+
+Geographic Location
+
+Climate and Weather
+
+Vegetation and Plant Life
+
+Animal Life
+
+Ecological Importance
+
+Environmental Challenges
 
 
 
-Visuals / Project Links
 
-
-
-References
-
-
-
-License Information 
 ### Technologies & Tools Used
 
 - **GitHub:** Organizing and presenting the digital portfolio.
@@ -62,34 +64,26 @@ License Information
 
 No special software or coding is required to view this project. Open the repository and explore the README sections to review the research, visuals, and scientific references.
 
-### Key Project Sections
-1. Introduction
-A temperate deciduous forest is a biome that has trees that lose their leaves during certain times of the year, especially in the fall. This biome experiences four seasons: spring, summer, fall, and winter. Each season brings changes in temperature and the environment. These forests are home to different types of plants and animals that depend on the environment to survive.
-2. Geographic Location
-Temperate deciduous forests are found in different parts of the world, including eastern North America, Europe, and eastern Asia. These forests usually grow in areas that receive enough rainfall and have moderate temperatures. The seasonal climate allows many different plants and animals to live in these environments.
-3. Climate and Weather
-One thing that makes this biome different is that it experiences four seasons throughout the year. The weather changes depending on the season.
-- Spring: Temperatures begin to warm up, and new leaves and flowers start growing.
-- Summer: The weather is usually warm and humid, which helps plants grow.
-- Fall: Temperatures start dropping, and tree leaves change colors before falling.
-- Winter: Temperatures become colder, and some areas experience snow.
-The average yearly precipitation is about 75–150 centimeters, which provides enough water for most of the vegetation in this biome.
-- **Biome Overview:** Climate, location, and environmental characteristics. 
-- **Plant Life:** Plant species, adaptations, and ecological roles.
-- **Animal Life:** Animal species, adaptations, and survival strategies.
-- **Ecological Relationships:** Interactions between organisms.
-- **Energy Flow:** Food web and energy transfer.
-- **Environmental Challenges:** Threats affecting the biome and possible conservation efforts.
-- **AI Disclosure:** Explanation of AI and digital tools used.
 
-### Scientific Visuals
+### Scientific Visuals & Project Links
 
 - Temperate Deciduous Forest Infographic
 - Temperate Forest Food Web
 
 ### References
+(The following sources were used to research information about the temperate deciduous forest biome):
 
-Scientific sources used to support the research are listed in the References section below.
+NASA Science. (n.d.). Mission: Biomes – Temperate Forest.
+https://science.nasa.gov/kids/earth/mission-biomes/biotemperate/
+
+OpenStax. (n.d.). Biology 2e: Terrestrial Biomes.
+https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes
+
+Arizona State University. (n.d.). Temperate Forest Biome. Ask A Biologist.
+https://askabiologist.asu.edu/explore/temperate-forest
+
+Ecological Society of America. (n.d.). Forests.
+https://esa.org/seeds/toolkits/forests/
 
 ### License
 

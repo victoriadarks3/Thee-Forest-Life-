@@ -1,6 +1,6 @@
-## 🌳 Thee Forest Focus
+# 🌳 Thee Forest Focus
 
-# AI-Enhanced Temperate Deciduous Forest Biome Analysis
+### AI-Enhanced Temperate Deciduous Forest Biome Analysis
 
 #### Project Overview
 
@@ -12,6 +12,8 @@ For this project, I chose to focus on the temperate deciduous forest biome. I wa
 
 *A colorful forest scene showing autumn foliage beside a lake.*
 Project Title
+
+
 
 
 
